@@ -14,3 +14,4 @@ venv/
 *.db
 audit_output/
 reports/output/
+paper_output/

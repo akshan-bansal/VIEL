@@ -33,6 +33,13 @@ The demo writes `audit_output/audit_evidence.json` (the §14 evidence package),
 store. A committed copy of the report is in
 [`docs/sample_audit_report.md`](docs/sample_audit_report.md).
 
+The research paper's figures and tables are regenerated, from the same pipeline, by
+
+```bash
+python scripts/paper_analysis.py all --out paper_output   # figures.json + replication.json (~30 s)
+pytest -m slow tests/replay/test_paper_analysis.py         # checks the paper's headline numbers
+```
+
 Other commands:
 
 ```bash
